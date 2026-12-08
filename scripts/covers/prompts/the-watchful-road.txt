@@ -1,0 +1,6 @@
+SUBJECT: "Live safety monitoring of a ride for both driver and passenger, on iOS and Android."
+Background: a minimal city street map in thin bone lines (a few blocks and intersections).
+On it: a route line with a small car icon partway along it; the travelled part of the route is solid orange, the rest is dotted bone.
+Above the car: concentric orange pulse rings (live signal).
+At the sides: two phone outlines (left and right) each showing a small pin on a mini map, connected to the car by faint signal arcs.
+The idea at a glance: "everyone can see the ride, live, right now."

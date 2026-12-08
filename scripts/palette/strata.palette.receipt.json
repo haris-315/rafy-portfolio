@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "recipe": "astryx-oklch-v2",
+  "generatorVersion": "palette-generator-v1",
+  "candidateFormatVersion": "palette-json-v1",
+  "candidateSha256": "a8d0f5b22d822b41f4e0e0d55b0cc6e0aca8d4fca1e97499b9ed54a550c6959c",
+  "preview": {
+    "version": "palette-preview-v1",
+    "sha256": "05dd2ba18b55232f5d5e8ade809fd0ca97c2ac0a0fc674bc176e485b2060e6bb"
+  },
+  "request": {
+    "recipe": "astryx-oklch-v2",
+    "vibrancy": 35,
+    "neutralProfile": "neutral-v1",
+    "modeStrategy": "light-and-dark",
+    "stops": [
+      4,
+      8,
+      12,
+      18,
+      26,
+      38,
+      52,
+      66,
+      78,
+      88,
+      94
+    ],
+    "families": [
+      {
+        "id": "glass",
+        "name": "glass",
+        "seed": "#5f8fb0",
+        "kind": "chromatic",
+        "anchors": []
+      },
+      {
+        "id": "heat",
+        "name": "heat",
+        "seed": "#ff5a1f",
+        "kind": "chromatic",
+        "anchors": [
+          {
+            "mode": "light",
+            "stop": 52,
+            "color": "#ff5a1f",
+            "policy": "exact"
+          }
+        ]
+      }
+    ]
+  },
+  "diagnostics": {
+    "families": {
+      "glass": {
+        "light": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 3.294965176993272,
+          "maximumAdjacentDeltaE": 13.245182919097209,
+          "maximumHueDrift": 6.071360182828585,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            4,
+            8,
+            12,
+            18,
+            26,
+            38
+          ],
+          "anchors": []
+        },
+        "dark": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 3.294965176993272,
+          "maximumAdjacentDeltaE": 12.24071890745691,
+          "maximumHueDrift": 5.61919134798643,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            8,
+            12,
+            18,
+            26
+          ],
+          "anchors": []
+        }
+      },
+      "heat": {
+        "light": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 3.755469055593646,
+          "maximumAdjacentDeltaE": 18.18445103994293,
+          "maximumHueDrift": 8.565853687064305,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            8,
+            12,
+            18,
+            26
+          ],
+          "anchors": [
+            {
+              "mode": "light",
+              "stop": 52,
+              "color": "#ff5a1f",
+              "policy": "exact",
+              "generatedColor": "#ff5a1f",
+              "deltaE": 0
+            }
+          ]
+        },
+        "dark": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 3.755469055593646,
+          "maximumAdjacentDeltaE": 12.127568552821616,
+          "maximumHueDrift": 5.611707217026833,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            12,
+            18
+          ],
+          "anchors": []
+        }
+      }
+    },
+    "coordination": [
+      {
+        "mode": "light",
+        "stop": 52,
+        "closestFamilies": [
+          "glass",
+          "heat"
+        ],
+        "minimumFamilyDeltaE": 28.385106642405745,
+        "strongestFamily": "heat",
+        "weakestFamily": "glass",
+        "chromaRatio": 3.5417917284334863
+      },
+      {
+        "mode": "dark",
+        "stop": 52,
+        "closestFamilies": [
+          "glass",
+          "heat"
+        ],
+        "minimumFamilyDeltaE": 22.174256750678797,
+        "strongestFamily": "heat",
+        "weakestFamily": "glass",
+        "chromaRatio": 1.4923379854276013
+      }
+    ]
+  }
+}

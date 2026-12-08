@@ -1,0 +1,5 @@
+SUBJECT: "An AI voice agent makes outbound calls at campaign scale without dropping any."
+Left: a neat vertical stack/queue of many identical phone-call cards (handset glyphs), drawn in bone, entering a funnel.
+Centre: the funnel feeds a single voice-agent node (a circle with a waveform inside) — the waveform is the orange accent.
+Right: from the agent, calls fan out to several handset icons; small return arrows (webhooks) come back from each handset to a status column of small checkmarks.
+The idea at a glance: "a queue in, conversations out, every outcome reported back."

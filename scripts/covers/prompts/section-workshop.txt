@@ -1,0 +1,6 @@
+SUBJECT: "The agents write. The machine verifies. I sign." — an AI-assisted engineering pipeline, read left to right.
+Left: a single sheet of paper (the spec) drawn as an outline with abstract horizontal lines, no letters.
+From it, four or five thin parallel lanes fan out; on each lane a small identical geometric agent (a simple rounded square with two dot eyes, minimal, not cute) carries a code block (a small rectangle of horizontal lines).
+The lanes converge into one narrow gate: a precise checkpoint frame with a check-mark shield. This verification gate is the focal point: mark it in signal orange with a soft orange glow. One lane's block is visibly rejected and bounced back (small curved arrow), showing the machine stops bad work.
+After the gate: a single fountain-pen nib making a short abstract scribble mark (a signature gesture, NOT letters), then a small smartphone outline launching upward with a few motion lines.
+The idea at a glance: "many agents work, one gate checks, one human signs."

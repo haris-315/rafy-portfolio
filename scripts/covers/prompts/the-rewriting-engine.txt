@@ -1,0 +1,5 @@
+SUBJECT: "AI rewrites a whole product catalogue in batch, with a human review before anything is accepted."
+Left: a grid of many small product cards (image square + text lines, no actual letters) in bone.
+Centre: a batch arrow passes them through a processing block (a box with a subtle sparkle / gear glyph).
+Right: one card shown enlarged as a side-by-side comparison — original on the left half, rewritten on the right half — with a small orange checkmark approving it, and a second compare pair below with a small cross.
+The idea at a glance: "speed of AI, safety of a review gate."

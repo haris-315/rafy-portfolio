@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#e6d9bb"/>
+  <!-- condensed R -->
+  <path d="M16 12h18a11 11 0 0 1 3.5 21.4L46 52H36l-7.4-17.5H25V52h-9zM25 20v7.5h8a3.75 3.75 0 0 0 0-7.5z" fill="#1c1b18"/>
+  <!-- stamp dot -->
+  <circle cx="51.5" cy="16" r="5" fill="#c8331f"/>
+</svg>

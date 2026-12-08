@@ -1,0 +1,10 @@
+STYLE (apply exactly; every image on this website must look like one set, and must match a black-and-white photocopied portrait):
+- A photograph reproduced as a cheap black-and-white PHOTOCOPY / xerox / fax scan. Real photographic subject and real light, NOT an illustration, NOT a diagram, NOT line art, NOT 3D render, NOT cartoon.
+- Pure monochrome toner: crushed blacks, blown-out light greys, heavy toner grain, speckle and dust, slight blur. Horizontal scanner smear streaks dragging across parts of the image, as if the page moved during scanning.
+- The paper tone is a flat cool light grey (like #D9DBDD). No sepia, no cream, no colour cast.
+- Exactly ONE colour in the whole image: a single loose, hand-drawn fluorescent orange (#FF5A1F) highlighter mark (a rough circle, a thick underline stroke or one scribbled arrow) drawn by hand on top of the print, marking the one thing named below. Translucent like a real highlighter, with uneven edges. Nothing else orange.
+- Moody, candid, slightly gritty documentary framing, like a page from an underground photocopied zine. Generous dark areas.
+- ABSOLUTELY NO readable text, letters, numbers, logos, watermarks, UI text or screens with words. Screens, if any, show only blurred light.
+- Print it like a page of a zine: the photograph sits on the grey paper with a visible paper margin around it, slightly uneven, as if photocopied on a flatbed. Flat toner, NO vignette, NO dark corners, NO motion streaks on the left or right edges, NO cinematic grading.
+- The highlighter is a single deliberate stroke or loop on the named thing, never a zigzag or a crossing-out.
+- Landscape 4:3, about 1600x1200.

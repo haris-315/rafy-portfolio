@@ -1,0 +1,5 @@
+SUBJECT: "AI coding agents work in parallel, but only machine-verified results get through."
+Left: a single goal node (a circle) that branches into a dependency graph (DAG) of task nodes arranged in vertical columns = parallel waves.
+Each task node has a tiny agent marker (a small cursor or bracket glyph) working on it.
+Right: all the task lines converge into a gate / checkpoint drawn as a narrow doorway. Results that pass through the gate glow orange; two or three lines stop at the gate with a small cross, rejected.
+The idea at a glance: "many agents, one strict gate, nothing passes on its own word."

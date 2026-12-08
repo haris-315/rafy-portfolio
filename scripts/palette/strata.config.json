@@ -1,0 +1,9 @@
+{
+  "recipe": "astryx-oklch-v2",
+  "stops": [4, 8, 12, 18, 26, 38, 52, 66, 78, 88, 94],
+  "vibrancy": 35,
+  "families": [
+    { "id": "glass", "seed": "#5f8fb0" },
+    { "id": "heat", "seed": "#ff5a1f", "anchors": [{ "mode": "light", "stop": 52, "color": "#ff5a1f", "policy": "exact" }] }
+  ]
+}

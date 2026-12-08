@@ -1,0 +1,5 @@
+SUBJECT: "About thirty production apps on two servers, backed up automatically offsite."
+Left/centre: two tall server racks in bone outline; each rack is filled with many small identical app blocks (around fifteen per rack), tidy and calm.
+From the racks, a dotted orange backup line flows on a schedule (small evenly spaced orange dots) to the right toward a sealed vault / cloud safe drawn in bone.
+Near the vault: a small row of three calendar squares, the oldest one fading out, showing automatic pruning.
+The idea at a glance: "everything runs quietly and the data always leaves the building."

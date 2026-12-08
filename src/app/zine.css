@@ -1,0 +1,1377 @@
+/* Hallmark · shape: a manager's case file, one product to a page · genre: editorial · theme: custom · redesign: palette and one section from the toner zine · job: hire · idea: "the site is the case file an engineering manager keeps on every product: typewriter black on a manila folder, and the only colour is a red rubber stamp on the thing that got delivered" · vibe: "case file, manila and rubber stamp"
+ * paper: #e6d9bb manila, with one dark folder-spine sheet #22261f · ink: #1c1b18 · accent: #c8331f stamp red as a fill under cream type, #a3261a as text · display: Antonio 700 · body: Newsreader · outlier: Caveat (his handwritten notes) · hero: his name across the top and his portrait printed in typewriter ink on manila under it, which breaks like glass · nav: a text masthead, no pills · footer: the colophon on the folder spine · imagery: product screenshots photocopied onto manila, his portrait and the team's in the same ink · signature: the process section pins a typed kickoff checklist instead of a picture
+ * axes: light/grotesk-heavy/warm · posture: restrained (the stamp marks the cover phrase, each product result, the email) · contrast: pass (ink 12.3:1, ink-2 6.3:1, red text 5.3:1 on manila; cream on stamp 4.6:1) · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R5 V5 · weakest: E, eight products, six rules and five jobs is a lot of paper; one product to a page, huge type and no chrome keep each screen to one idea */
+/* Hallmark · finish-review: subagent · 8 findings · 7 resolved 1 partial (the scenes: stand-ins withdrawn, products print as type until Antigravity makes their scenes, see scripts/scans/generate-missing.sh) · gap: the thesis scene is remade to the workshop recipe on the next generation run */
+/* Hallmark · answered F8 · two scroll patterns, both the same copier: sheets land on the pile and prints scan in under the lamp · the owner asked for more motion and surprise after the still version, and both share one material */
+/* Hallmark · waive 44c · the cover print is pasted at the right edge under the name, a zine cover, not a centred hero visual · moving it beside the lede would turn the cover back into a split hero */
+/* Hallmark · waive 39b · each of the six rules is a full-width row that opens that rule's page in the Doctrine panel · the maxim beside the name is what the row is read for, so it cannot shrink to a 52px strip */
+
+/* ─────────────────────────────────────────────────────────────
+   Paper stocks. A sheet sets the shared tokens, so every component on it (notes, the pile, the doctrine trigger) prints in its ink.
+   ───────────────────────────────────────────────────────────── */
+.sheet {
+  --bg: var(--color-copy);
+  --ink: var(--color-toner);
+  --ink-2: var(--color-ink-2);
+  --signal: var(--color-burnt);
+  --color-focus: var(--color-burnt);
+  position: relative;
+  background: var(--bg);
+  color: var(--ink);
+  padding-block: var(--section-gap);
+}
+.sheet--black {
+  --bg: var(--color-deep);
+  --ink: #efe5cc;
+  --ink-2: #c9bea3;
+  --signal: #ec7a5f;
+  --color-focus: #efe5cc;
+}
+.sheet--orange {
+  --bg: var(--color-highlighter);
+  --ink: var(--color-toner);
+  --ink-2: var(--color-toner);
+  --signal: var(--color-toner);
+  --carbon: var(--color-toner);
+  --color-focus: var(--color-toner);
+}
+.frame {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  box-sizing: border-box;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Type
+   ───────────────────────────────────────────────────────────── */
+.headline {
+  margin: 0 0 var(--space-xl);
+  max-width: 16ch;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3rem, 8.4vw, 8.5rem);
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+.subhead {
+  margin: var(--space-2xl) 0 var(--space-md);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-xl);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+/* The one highlighter stroke: a ragged brush mark masked from public/marks, multiplied onto the folder like a red stamp,
+   a little crooked and never the same twice. It marks only what was fixed. */
+.stroke {
+  position: relative;
+  z-index: 0;
+  display: inline-block;
+  max-width: 100%;
+  color: var(--color-stamp-ink);
+}
+.stroke::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0.12em -0.22em -0.02em -0.14em;
+  background: var(--color-highlighter);
+  -webkit-mask: url("/marks/stroke-0.png") center / 100% 100% no-repeat;
+  mask: url("/marks/stroke-0.png") center / 100% 100% no-repeat;
+  mix-blend-mode: multiply;
+  transform: rotate(-1.4deg);
+}
+.stroke[data-mark="1"]::before {
+  inset: 0.18em -0.3em 0 -0.1em;
+  -webkit-mask-image: url("/marks/stroke-1.png");
+  mask-image: url("/marks/stroke-1.png");
+  transform: rotate(0.9deg);
+}
+.stroke[data-mark="2"]::before {
+  inset: 0.08em -0.16em 0.04em -0.24em;
+  -webkit-mask-image: url("/marks/stroke-2.png");
+  mask-image: url("/marks/stroke-2.png");
+  transform: rotate(-0.5deg);
+}
+.text-link {
+  font-size: var(--text-lead);
+  font-weight: 400;
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+.text-link:hover {
+  text-decoration-thickness: 4px;
+}
+.text-link:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+.text-link:active {
+  opacity: 0.8;
+}
+
+/* One button: a solid block of toner, set in the display face like a stamped label. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  min-height: 48px;
+  padding: 0 var(--space-lg);
+  border: 0;
+  border-radius: 0;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+.button:hover {
+  background: var(--ink-2);
+  color: var(--bg);
+}
+.button:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+.button:active {
+  transform: translateY(2px);
+}
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Prints: photocopies pasted slightly off square, which scan in as they arrive
+   ───────────────────────────────────────────────────────────── */
+.scan {
+  position: relative;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+  background: var(--color-copy-2);
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform var(--dur-long) var(--ease-out);
+}
+.scan img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.scan--tilt-r {
+  --tilt: 1.2deg;
+}
+.scan--tilt-l {
+  --tilt: -1.4deg;
+}
+a.scan:hover {
+  transform: rotate(0deg);
+}
+@keyframes scan-in {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   The cover: his name pasted in toner, the photocopied portrait pasted under it as a print
+   ───────────────────────────────────────────────────────────── */
+.hero.sheet {
+  height: 100svh;
+  min-height: 640px;
+  padding: calc(var(--space-2xl) + var(--space-sm)) 0 var(--space-lg);
+  box-sizing: border-box;
+  overflow: hidden;
+  background: var(--bg);
+}
+.cover__stage.hero__stage {
+  position: relative;
+  inset: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto 1fr;
+  column-gap: var(--space-3xl);
+  width: 100%;
+  max-width: var(--container);
+  height: 100%;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  box-sizing: border-box;
+}
+.cover__name {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  position: relative;
+  z-index: 3;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3rem, min(14.6vw, calc(var(--container) * 0.138)), 12.75rem);
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+.cover__print.hero__figure {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: end;
+  position: relative;
+  left: auto;
+  bottom: auto;
+  z-index: 2;
+  width: auto;
+  height: min(54svh, 500px);
+  aspect-ratio: var(--print-ratio);
+  margin-top: var(--space-4xl);
+  transform: rotate(1.8deg);
+}
+.cover__print .portrait__photo {
+  object-fit: cover;
+}
+.cover__copy {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: end;
+  display: grid;
+  gap: var(--space-sm);
+  max-width: 46ch;
+}
+.cover__lede {
+  font-size: clamp(1.375rem, 1.9vw, 1.875rem);
+  line-height: 1.3;
+}
+.cover__role {
+  color: var(--ink-2);
+}
+.cover__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-top: var(--space-sm);
+}
+.cover__try {
+  font-style: italic;
+  font-size: var(--text-sm);
+  color: var(--ink-2);
+}
+.cover__note {
+  right: calc(100% + var(--space-sm));
+  top: 34%;
+  white-space: nowrap;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Thesis
+   ───────────────────────────────────────────────────────────── */
+.thesis__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--space-xl) var(--space-3xl);
+  align-items: start;
+}
+.thesis__head {
+  grid-column: 1 / -1;
+  max-width: 13ch;
+}
+.thesis__scan {
+  grid-column: 2;
+  grid-row: 2 / span 2;
+  aspect-ratio: 4 / 3;
+}
+.thesis__statement {
+  grid-column: 1;
+  max-width: 30ch;
+  font-size: var(--text-statement, clamp(1.5rem, 2.6vw, 2.5rem));
+  line-height: 1.25;
+}
+.thesis__gloss {
+  grid-column: 1;
+  max-width: 56ch;
+  font-size: var(--text-lead);
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.thesis__facts {
+  grid-column: 1;
+  max-width: 56ch;
+  font-size: var(--text-lead);
+  line-height: 1.55;
+}
+/* ─────────────────────────────────────────────────────────────
+   The work: one product to a page
+   ───────────────────────────────────────────────────────────── */
+.work__head {
+  position: relative;
+  margin-bottom: var(--space-4xl);
+}
+.work__head .headline {
+  margin-bottom: var(--space-md);
+}
+.work__line {
+  font-size: var(--text-lead);
+  color: var(--ink-2);
+}
+
+.spread {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--space-xl) var(--space-3xl);
+  align-items: center;
+  margin-bottom: var(--space-4xl);
+}
+.spread__image {
+  aspect-ratio: 4 / 3;
+  --tilt: -1deg;
+}
+.spread[data-layout="right"] .spread__image {
+  order: 2;
+  --tilt: 1.3deg;
+}
+.spread[data-layout="right"] {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+.spread[data-layout="full"] {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+}
+.spread[data-layout="full"] .spread__image {
+  grid-column: 1 / -1;
+  aspect-ratio: 21 / 9;
+  --tilt: 0.6deg;
+}
+.spread[data-layout="full"] .spread__text {
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: var(--space-3xl);
+}
+.spread[data-layout="full"] .spread__story,
+.spread[data-layout="full"] .spread__text > .text-link {
+  grid-column: 2;
+}
+.spread[data-layout="full"] .spread__story {
+  grid-row: 1 / span 3;
+}
+.spread-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3xl);
+  align-items: start;
+  margin-bottom: var(--space-4xl);
+}
+.spread[data-layout="half"] {
+  grid-template-columns: minmax(0, 1fr);
+  margin-bottom: 0;
+}
+.spread-pair .spread:nth-child(2) {
+  margin-top: var(--space-3xl);
+}
+.spread-pair .spread:nth-child(2) .spread__image {
+  --tilt: 1.5deg;
+}
+.spread__text {
+  display: grid;
+  align-content: start;
+  gap: var(--space-sm);
+}
+.spread__result {
+  margin-bottom: var(--space-xs);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.25rem, 4.6vw, 4.75rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.spread__stack {
+  margin-top: calc(var(--space-xs) * -1);
+  font-style: italic;
+  color: var(--ink-2);
+}
+/* type: no scene yet, so the page prints as type across two columns */
+.spread[data-layout="type"] {
+  grid-template-columns: minmax(0, 1fr);
+}
+.spread[data-layout="type"] .spread__text {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: var(--space-3xl);
+}
+.spread[data-layout="type"] .spread__story,
+.spread[data-layout="type"] .spread__text > .text-link {
+  grid-column: 2;
+}
+.spread[data-layout="type"] .spread__story {
+  grid-row: 1 / span 4;
+  margin-top: 0;
+}
+.spread-pair .spread[data-layout="type"] .spread__text {
+  grid-template-columns: minmax(0, 1fr);
+}
+.spread-pair .spread[data-layout="type"] .spread__story,
+.spread-pair .spread[data-layout="type"] .spread__text > .text-link {
+  grid-column: 1;
+  grid-row: auto;
+}
+.spread__title {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--text-xl);
+  line-height: 1.2;
+}
+.spread__title a {
+  text-decoration: none;
+  white-space: nowrap;
+}
+.spread__title a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+.spread__title a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+.spread__who {
+  color: var(--ink-2);
+}
+.spread__story {
+  display: grid;
+  gap: var(--space-xs);
+  margin-block: var(--space-sm);
+  max-width: 52ch;
+}
+.spread__story strong {
+  font-weight: 700;
+}
+.spread__text > .text-link {
+  justify-self: start;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   AI-assisted engineering, on the black sheet
+   ───────────────────────────────────────────────────────────── */
+.maxim {
+  max-width: 18ch;
+}
+.workshop__dek {
+  max-width: 44ch;
+  font-size: var(--text-lead);
+  color: var(--ink-2);
+}
+.workshop__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: var(--space-3xl);
+  align-items: start;
+  margin-top: var(--space-3xl);
+}
+.workshop__scan {
+  aspect-ratio: 4 / 3;
+}
+/* The workshop pins a typed kickoff checklist where the other pages print a picture: typewriter type on a manila slip,
+   clipped to the dark folder spine, with the done lines in stamp red. */
+.log {
+  aspect-ratio: auto;
+  margin: 0;
+  padding: var(--space-xl) var(--space-lg);
+  background: var(--color-copy);
+  --ink: var(--color-toner);
+  --ink-2: var(--color-ink-2);
+  --signal: var(--color-burnt);
+  box-shadow: 0 18px 36px -18px rgb(0 0 0 / 0.6);
+  transform: rotate(-1.2deg);
+}
+.log pre {
+  margin: 0;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: clamp(0.8125rem, 0.4vw + 0.7rem, 1rem);
+  line-height: 1.9;
+  white-space: pre-wrap;
+  color: var(--ink-2);
+}
+.log__cmd {
+  color: var(--ink);
+}
+.log__ok {
+  color: var(--signal);
+}
+.workshop__steps .subhead {
+  margin-top: 0;
+}
+.steps {
+  margin: 0;
+  padding-left: 1.4em;
+  display: grid;
+  gap: var(--space-md);
+  font-size: var(--text-lead);
+  line-height: 1.45;
+}
+.steps li::marker {
+  font-family: var(--font-display);
+  color: var(--signal);
+}
+.desk {
+  margin: 0;
+  padding: 0 0 0 1.2em;
+  display: grid;
+  gap: var(--space-sm);
+  max-width: 72ch;
+  font-size: var(--text-lead);
+  line-height: 1.45;
+}
+.desk strong {
+  font-weight: 700;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Method: six rules, each opens its page
+   ───────────────────────────────────────────────────────────── */
+.method .frame {
+  position: relative;
+}
+.method__line {
+  max-width: 48ch;
+  margin-bottom: var(--space-2xl);
+  font-size: var(--text-lead);
+  color: var(--ink-2);
+}
+.rules {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-xs);
+}
+.rules__link {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--space-xl);
+  align-items: baseline;
+  width: 100%;
+  padding: var(--space-md) 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+.rules__link:hover .rules__name {
+  text-decoration: underline;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 0.12em;
+}
+.rules__link:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.rules__link:active {
+  transform: translateY(1px);
+}
+.rules__no,
+.rules__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3.4vw, 3.25rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+.rules__maxim {
+  font-size: var(--text-lead);
+  line-height: 1.4;
+}
+.rules__item {
+  position: relative;
+}
+.rules__note {
+  right: 0;
+  top: 70%;
+}
+/* Handwritten notes are in pencil, not highlighter: the orange is kept for what was fixed. */
+.sheet .note {
+  color: var(--ink-2);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Experience
+   ───────────────────────────────────────────────────────────── */
+.record__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2xl);
+}
+.record__item {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 0.8fr) minmax(0, 1.2fr);
+  grid-template-areas:
+    "when house text"
+    "when office text";
+  gap: var(--space-2xs) var(--space-xl);
+  align-items: start;
+}
+.record__when {
+  grid-area: when;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+}
+.record__house {
+  grid-area: house;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+.record__office {
+  grid-area: office;
+  color: var(--ink-2);
+}
+.record__text {
+  grid-area: text;
+  max-width: 60ch;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   The stack, loose: plain words with weight, no chips
+   ───────────────────────────────────────────────────────────── */
+.stack {
+  padding-bottom: 0;
+}
+.stack .pile {
+  border: 0;
+  padding-top: 0;
+}
+.stack .pile__head .label {
+  font-size: var(--text-md);
+  color: var(--ink-2);
+}
+.stack .pile__tag {
+  padding: 0 0.08em;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 4.75rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+.stack .pile__tag[data-tone="ghost"] {
+  background: transparent;
+  color: var(--ink-2);
+}
+.stack .pile__tag[data-tone="signal"] {
+  background: transparent;
+  color: var(--ink);
+}
+.stack .pile--live .pile__tag.is-held {
+  box-shadow: none;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Contact, on the orange sheet
+   ───────────────────────────────────────────────────────────── */
+.contact .frame {
+  position: relative;
+}
+.contact__head {
+  max-width: 19ch;
+}
+.contact__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--space-3xl);
+  align-items: start;
+}
+.contact__reach {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: var(--space-lg);
+}
+.contact__question {
+  max-width: 26ch;
+  font-size: var(--text-xl);
+  line-height: 1.3;
+}
+.contact__email {
+  justify-self: start;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 4.4vw, 4.25rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 0.12em;
+}
+.contact__email:hover {
+  text-decoration-thickness: 6px;
+}
+.contact__email:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+.contact__email:active {
+  opacity: 0.85;
+}
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-lg);
+}
+.contact .button:focus-visible {
+  outline-color: var(--color-toner);
+}
+.contact__permission {
+  font-style: italic;
+}
+.contact .contact__signature {
+  margin-top: 0;
+  color: var(--ink);
+}
+.contact__scan {
+  aspect-ratio: 4 / 5;
+}
+.contact__facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-xl);
+  margin: var(--space-4xl) 0 0;
+}
+.contact__facts dt {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  text-transform: uppercase;
+}
+.contact__facts dd {
+  margin: var(--space-2xs) 0 0;
+}
+.contact .local-time {
+  text-transform: none;
+}
+.doubts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2xl) var(--space-3xl);
+}
+.doubts__doubt {
+  margin-bottom: var(--space-xs);
+  font-style: italic;
+}
+.doubts__answer {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 2.4vw, 2.25rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+
+/* ─────────────────────────────────────────────────────────────
+   Narrow screens
+   ───────────────────────────────────────────────────────────── */
+@media (max-width: 60rem) {
+  .thesis__grid,
+  .spread,
+  .spread[data-layout="right"],
+  .spread[data-layout="full"],
+  .spread[data-layout="full"] .spread__text,
+  .spread-pair,
+  .workshop__grid,
+  .contact__grid,
+  .doubts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .thesis__scan,
+  .thesis__statement,
+  .thesis__gloss,
+  .spread[data-layout="full"] .spread__story,
+  .spread[data-layout="full"] .spread__text > .text-link {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .spread[data-layout="right"] .spread__image {
+    order: 0;
+  }
+  .spread[data-layout="full"] .spread__image {
+    aspect-ratio: 4 / 3;
+  }
+  .spread-pair .spread:nth-child(2) {
+    margin-top: var(--space-xl);
+  }
+  .contact__facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .rules__link {
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+    gap: var(--space-xs) var(--space-md);
+  }
+  .rules__maxim {
+    grid-column: 2;
+  }
+  .record__item {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "when" "house" "office" "text";
+  }
+  .hero.sheet {
+    height: auto;
+  }
+  .cover__stage.hero__stage {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    height: auto;
+  }
+  .cover__name {
+    font-size: clamp(2.25rem, 14.6vw, 6.75rem);
+  }
+  .cover__print.hero__figure {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: center;
+    height: min(62svh, 520px);
+    margin: var(--space-lg) 0 var(--space-xl);
+  }
+  .cover__copy {
+    grid-row: 3;
+  }
+  .cover__try,
+  .cover__note {
+    display: none;
+  }
+  .spread[data-layout="type"] .spread__text {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .spread[data-layout="type"] .spread__story,
+  .spread[data-layout="type"] .spread__text > .text-link {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .stack .pile__tag {
+    font-size: 1.75rem;
+  }
+  /* Margin notes join the flow instead of hanging off the edge. */
+  .sheet:not(.hero) .note {
+    position: relative;
+    inset: auto;
+    max-width: 100%;
+    margin: var(--space-sm) var(--space-md) var(--space-md);
+    white-space: normal;
+  }
+  .hero.sheet .hero__note {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scan,
+  .button,
+  .text-link,
+  .rules__link {
+    transition: none;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Marking it up: whatever you select is highlighter, and it stays (Surprises keeps it with the Highlight API)
+   ───────────────────────────────────────────────────────────── */
+.sheet ::selection {
+  background: var(--color-highlighter);
+  color: var(--color-stamp-ink);
+}
+::highlight(pen) {
+  background-color: var(--color-highlighter);
+  color: var(--color-stamp-ink);
+}
+.thesis__invite {
+  right: 0;
+  bottom: calc(var(--space-2xl) * -1);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   People
+   ───────────────────────────────────────────────────────────── */
+.people {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--space-3xl);
+  align-items: end;
+  margin-top: var(--space-4xl);
+}
+.people__head {
+  max-width: 18ch;
+  font-size: clamp(2.25rem, 4.4vw, 4.5rem);
+  margin-bottom: var(--space-md);
+}
+.people__line {
+  font-size: var(--text-lead);
+  color: var(--ink-2);
+}
+.people__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-xl);
+}
+.people__link {
+  display: grid;
+  gap: var(--space-2xs);
+  color: inherit;
+  text-decoration: none;
+}
+.people__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 3.75rem);
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.1em;
+}
+.people__link:hover .people__name {
+  text-decoration-thickness: 6px;
+}
+.people__link:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+.people__link:active {
+  opacity: 0.8;
+}
+.people__role {
+  font-style: italic;
+  color: var(--ink-2);
+}
+.people__what {
+  max-width: 46ch;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Spread details: the hook line and the credit
+   ───────────────────────────────────────────────────────────── */
+.spread__figure {
+  position: relative;
+  margin: 0;
+}
+.spread__figure .scan {
+  width: 100%;
+}
+.spread__hook {
+  margin-block: var(--space-xs);
+  max-width: 34ch;
+  font-style: italic;
+  font-size: var(--text-xl);
+  line-height: 1.3;
+}
+.spread__credit {
+  margin-top: var(--space-sm);
+  font-size: var(--text-sm);
+  font-style: italic;
+  color: var(--ink-2);
+}
+.spread__credit a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+.spread__credit a:hover {
+  text-decoration-thickness: 2px;
+}
+.spread__credit a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.record__house a {
+  color: inherit;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.12em;
+}
+.record__house a:hover {
+  text-decoration-thickness: 4px;
+}
+.record__house a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   The pencil note that turns up when the reader goes quiet
+   ───────────────────────────────────────────────────────────── */
+.whisper {
+  position: fixed;
+  left: var(--space-lg);
+  bottom: var(--space-lg);
+  z-index: var(--z-toast);
+  max-width: 22ch;
+  margin: 0;
+  padding: var(--space-xs) var(--space-md);
+  background: var(--color-copy);
+  color: var(--color-toner);
+  font-family: var(--font-hand);
+  font-size: var(--text-xl);
+  line-height: 1.15;
+  pointer-events: none;
+  transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+}
+.whisper:empty {
+  display: none;
+}
+.js .whisper {
+  transform: translateY(24px) rotate(-2deg);
+  opacity: 0;
+}
+.js .whisper[data-open] {
+  opacity: 1;
+  transform: rotate(-2deg);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Motion: the cover prints, sheets land on the pile, prints scan in under the lamp, the copier jams
+   ───────────────────────────────────────────────────────────── */
+.cover {
+  position: relative;
+}
+.jam-note {
+  position: absolute;
+  left: 8%;
+  top: 52%;
+  z-index: 5;
+  font-family: var(--font-hand);
+  font-size: var(--text-2xl);
+  color: var(--color-toner);
+  background: var(--color-copy);
+  padding: 0 var(--space-xs);
+  transform: rotate(-4deg);
+  pointer-events: none;
+}
+.scan[data-jam] {
+  transform: rotate(-5deg) translate(-3%, 3%);
+  cursor: pointer;
+}
+.scan[data-jam] img {
+  animation: none;
+  clip-path: inset(0 0 44% 0);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .js:not(.is-ready) .cover__stage {
+    clip-path: inset(0 0 100% 0);
+  }
+  .is-ready .cover__stage {
+    animation: cover-print 1.5s steps(30) both;
+  }
+  .is-ready .cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 6;
+    pointer-events: none;
+    background: linear-gradient(to bottom, transparent calc(100% - 14px), var(--color-lamp) calc(100% - 14px));
+    animation: lamp 1.5s steps(30) both;
+  }
+  .scan.is-jamming {
+    animation: jam-shake 0.5s steps(3) 2;
+  }
+  .scan.is-unjamming img {
+    animation: unjam 0.9s steps(14) both;
+  }
+  @supports (animation-timeline: view()) {
+    .sheet:not(.hero) {
+      transform-origin: 50% 0;
+      animation: lay-down linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+      box-shadow: 0 -12px 28px -20px color-mix(in oklab, var(--color-deep) 55%, transparent);
+    }
+    .sheet:nth-of-type(even) {
+      --lay: 1.1deg;
+    }
+  }
+}
+@keyframes cover-print {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes lamp {
+  from {
+    transform: translateY(-100%);
+    opacity: 1;
+  }
+  95% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 0;
+  }
+}
+@keyframes lamp-scroll {
+  from {
+    transform: translateY(-100%);
+    opacity: 1;
+  }
+  96% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 0;
+  }
+}
+@keyframes lay-down {
+  from {
+    transform: translateY(6vh) rotate(var(--lay, -1.2deg));
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes jam-shake {
+  33% {
+    translate: -6px 2px;
+  }
+  66% {
+    translate: 5px -3px;
+  }
+}
+@keyframes unjam {
+  from {
+    clip-path: inset(0 0 44% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .whisper {
+    transition: none;
+  }
+}
+@media (max-width: 60rem) {
+  .people {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .whisper {
+    left: var(--space-md);
+    right: var(--space-md);
+    max-width: none;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   The Rules: six index cards, dealt crooked, flipped by hand
+   ───────────────────────────────────────────────────────────── */
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-xl) var(--space-lg);
+}
+.cards__item {
+  position: relative;
+  display: grid;
+  gap: var(--space-sm);
+  perspective: 1400px;
+  transform: rotate(var(--deal));
+  transition: transform var(--dur-long) var(--ease-out);
+}
+.cards__item:hover {
+  transform: rotate(0deg) translateY(-6px);
+}
+.card {
+  display: grid;
+  min-height: 300px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.7s var(--ease-out);
+}
+.card[data-flipped] {
+  transform: rotateY(180deg);
+}
+.card:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+.card:active {
+  scale: 0.99;
+}
+.card__face {
+  grid-area: 1 / 1;
+  display: grid;
+  align-content: start;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  background: var(--color-copy-2);
+  box-shadow: 0 10px 24px -16px color-mix(in oklab, var(--color-deep) 60%, transparent);
+  backface-visibility: hidden;
+}
+.card__back {
+  transform: rotateY(180deg);
+  background: var(--color-toner);
+  color: var(--color-copy);
+}
+.card__no {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-3xl);
+  line-height: 1;
+}
+.card__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 2.4vw, 2.25rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.card__maxim {
+  font-size: var(--text-lead);
+  line-height: 1.4;
+}
+.card__practice {
+  line-height: 1.5;
+}
+.card__yields {
+  font-style: italic;
+  color: var(--color-paper-3);
+}
+.card__more {
+  justify-self: start;
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+.cards__note {
+  right: 0;
+  bottom: calc(var(--space-xl) * -1);
+}
+@media (max-width: 60rem) {
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .cards__item {
+    transition: none;
+  }
+}
+
+/* The print sits in a figure with its credit, so page placement applies to the figure. */
+.spread[data-layout="full"] .spread__figure {
+  grid-column: 1 / -1;
+}
+.spread[data-layout="right"] .spread__figure {
+  order: 2;
+}
+@media (max-width: 60rem) {
+  .spread[data-layout="right"] .spread__figure {
+    order: 0;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   The team: three photocopied portraits, pasted crooked
+   ───────────────────────────────────────────────────────────── */
+.team__line {
+  max-width: 52ch;
+  margin-bottom: var(--space-3xl);
+  font-size: var(--text-lead);
+  color: var(--ink-2);
+}
+.team__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3xl) var(--space-xl);
+}
+.team__member {
+  display: grid;
+  align-content: start;
+  gap: var(--space-xs);
+}
+.team__photo {
+  aspect-ratio: 1;
+  margin-bottom: var(--space-md);
+}
+.team__member:nth-child(even) {
+  margin-top: var(--space-xl);
+}
+.team__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+.team__role {
+  font-style: italic;
+  font-size: var(--text-lg);
+  color: var(--ink-2);
+}
+.team__site {
+  justify-self: start;
+}
+@media (max-width: 60rem) {
+  .team__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-xl) var(--space-md);
+  }
+  .team__member:nth-child(even) {
+    margin-top: 0;
+  }
+  .team__photo {
+    max-width: 22rem;
+  }
+}
+

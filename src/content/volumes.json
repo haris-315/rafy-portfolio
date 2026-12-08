@@ -1,0 +1,476 @@
+[
+  {
+    "slug": "scaleconnect",
+    "title": "ScaleConnect & ScaleApp",
+    "dek": "Two products for the Australian property market: ScaleApp helps buyers plan a portfolio, and ScaleConnect gives mortgage brokers an AI-powered view of their whole loan book.",
+    "principal": "Scale",
+    "principalUrl": "https://scaleconnect.com.au",
+    "field": "Property · Finance · AI",
+    "period": "2025 — 2026",
+    "role": "Delivery lead and DevOps, Zylo Technologies",
+    "instruments": [
+      "React Native",
+      "Expo",
+      "NestJS",
+      "Python",
+      "LiveKit",
+      "AI agents",
+      "Docker"
+    ],
+    "doctrine": [
+      "III",
+      "IV"
+    ],
+    "featured": true,
+    "problem": "Brokers lose clients between loans, and buyers can't see the plan behind their next property.",
+    "outcome": "A mobile app for buyers and a broker platform with AI agents, sharing one client and one conversation.",
+    "highlight": {
+      "value": "Two products, one client",
+      "label": "Mobile app, broker platform, AI agents"
+    },
+    "cover": "/scans/scaleconnect.webp",
+    "thesis": [
+      "A mortgage broker's best clients are the ones they already have. Most brokers only hear from them when a loan is due.",
+      "On the other side, a buyer planning a second or third property has no clear picture of what to do next."
+    ],
+    "catalyst": [
+      "Scale is two products. ScaleApp is the mobile app buyers use to set property goals, forecast cash flow and build a strategy. ScaleConnect is the broker side: a client dashboard and a set of AI agents for client education, reviews, readiness tracking, scheduling and meeting notes.",
+      "Between them: a React Native app, an AI agent, a mobile backend and a NestJS service, built by different people at the same time."
+    ],
+    "friction": {
+      "body": [
+        "Two products sharing clients means two teams sharing one data model. The handoff from the app's assistant to a licensed broker was planned first, because that's where users get lost.",
+        "Each service deploys on its own, so a delay in one product doesn't hold up the other."
+      ],
+      "quote": "The handoff is the product."
+    },
+    "monument": {
+      "body": [
+        "ScaleApp is in the App Store and Google Play, and ScaleConnect is opening to brokers through its waitlist."
+      ],
+      "metrics": [
+        {
+          "value": "2",
+          "label": "Products sharing one client"
+        },
+        {
+          "value": "4",
+          "label": "Services, each deployed on its own"
+        },
+        {
+          "value": "5",
+          "label": "AI agents on the broker side"
+        }
+      ]
+    },
+    "numeral": "I"
+  },
+  {
+    "slug": "truck75",
+    "numeral": "II",
+    "title": "Truck75",
+    "dek": "A managed dispatch service for US owner-operators and small fleets: AI scores the loads, a dispatcher decides, the driver drives.",
+    "principal": "Truck75",
+    "principalUrl": "https://truck75.com",
+    "field": "Logistics · Dispatch · Voice AI",
+    "period": "2026 — Present",
+    "role": "Delivery lead and DevOps, Zylo Technologies",
+    "instruments": [
+      "FastAPI",
+      "PostgreSQL",
+      "Next.js",
+      "Flutter",
+      "Vapi",
+      "Docker",
+      "Nginx"
+    ],
+    "doctrine": [
+      "I",
+      "II"
+    ],
+    "featured": true,
+    "problem": "Five consoles, a driver app, a voice agent and a backend, built by several people at once, can drift apart in a week.",
+    "outcome": "One written spec, one build order and one progress tracker that the whole team builds from.",
+    "highlight": {
+      "value": "145 pages, one spec",
+      "label": "Backend, 5 consoles, driver app, voice agent"
+    },
+    "cover": "/scans/truck75.webp",
+    "thesis": [
+      "Truck75 is a dispatch service for owner-operators in the US. It has five web consoles, a Flutter driver app, a Vapi voice agent for sales, and a backend under all of it.",
+      "That's a lot of people building a lot of parts at the same time."
+    ],
+    "catalyst": [
+      "The plan lives in a private wiki: 145 pages covering the product, the architecture, every state a load can be in, the business rules, the decisions still open, and the order things get built in. It replaced the Notion wiki in October 2026, and it changes only by pull request."
+    ],
+    "friction": {
+      "body": [
+        "When two pages disagree, the hub wins and the conflict goes to the owner. Every role, from dispatcher to driver to motor carrier owner, has its own page, so a developer building a screen knows exactly who is using it and why.",
+        "Then the servers: the backend, workers and consoles run in containers behind Nginx, on machines set up to be rebuilt from scripts."
+      ],
+      "quote": "AI recommends. The dispatcher decides. The driver executes."
+    },
+    "monument": {
+      "body": [
+        "Truck75 is live at truck75.com and still growing, with the build tracked page by page against the plan."
+      ],
+      "metrics": [
+        {
+          "value": "145",
+          "label": "Wiki pages, changed only by pull request"
+        },
+        {
+          "value": "5",
+          "label": "Web consoles on one backend"
+        },
+        {
+          "value": "1",
+          "label": "Build order the whole team follows"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "brewly",
+    "numeral": "III",
+    "title": "Brewly",
+    "dek": "Voice ordering for coffee shops: a customer talks, the agent takes the order, and the screen keeps up.",
+    "principal": "Brewly",
+    "field": "Hospitality · Voice AI",
+    "period": "2025 — 2026",
+    "role": "Delivery lead and DevOps, Zylo Technologies",
+    "instruments": [
+      "Flutter",
+      "LiveKit",
+      "WebSockets",
+      "Next.js",
+      "Python",
+      "Docker"
+    ],
+    "doctrine": [
+      "III",
+      "IV"
+    ],
+    "featured": true,
+    "problem": "A voice agent that hesitates at a counter is worse than no agent at all.",
+    "outcome": "A voice ordering app, a drive-thru agent, an admin dashboard and a landing page, shipped as one product.",
+    "highlight": {
+      "value": "Four parts, one launch",
+      "label": "App, drive-thru agent, dashboard, site"
+    },
+    "cover": "/scans/brewly.webp",
+    "thesis": [
+      "“One oat latte. Actually, make it two.” Ordering by voice only works if the agent catches the correction before the barista looks up."
+    ],
+    "catalyst": [
+      "Brewly came out as four separate pieces: the ordering app, a drive-thru voice agent, an admin dashboard for bundles, promotions and sales, and the landing page. Different people built each one."
+    ],
+    "friction": {
+      "body": [
+        "Four parts means four places for a launch to slip. They shipped against one plan with one person tracking where each piece stood, so a late piece showed up early on the board, not on launch day."
+      ],
+      "quote": "Four parts, one date, one person who knows where each one is."
+    },
+    "monument": {
+      "body": [
+        "Brewly runs voice ordering in the app and at the drive-thru, with a dashboard the shop uses to run promotions."
+      ],
+      "metrics": [
+        {
+          "value": "4",
+          "label": "Parts shipped as one product"
+        },
+        {
+          "value": "1",
+          "label": "Voice agent, in app and at the drive-thru"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tidyup",
+    "numeral": "IV",
+    "title": "TidyUp",
+    "dek": "A home-cleaning service in Frankfurt: book in the app, pay up front, and a coordinator checks every request.",
+    "principal": "TidyUp",
+    "principalUrl": "https://trytidyup.com/en",
+    "field": "Home services · Germany",
+    "period": "2026",
+    "role": "Delivery lead and DevOps, Zylo Technologies",
+    "instruments": [
+      "Flutter",
+      "FastAPI",
+      "Stripe",
+      "Next.js",
+      "Docker"
+    ],
+    "doctrine": [
+      "III",
+      "VI"
+    ],
+    "featured": true,
+    "problem": "Nobody wants a stranger at the door and a price that changes at checkout.",
+    "outcome": "A bilingual booking app, a coordinator console and the server it runs on, built from zero.",
+    "highlight": {
+      "value": "Zero to launch",
+      "label": "App, console, site and server"
+    },
+    "cover": "/scans/tidyup.webp",
+    "thesis": [
+      "Cleaning services lose customers at two moments: when the price moves, and when the person who shows up is a surprise."
+    ],
+    "catalyst": [
+      "TidyUp was built from zero for a client in Frankfurt: a Flutter app in German and English with Stripe, a FastAPI backend with a booking state machine, the console a coordinator uses to check every request, the landing page, and the server."
+    ],
+    "friction": {
+      "body": [
+        "A client in another country and time zone needs to see progress without chasing it. Builds went out for the client to try as they were made, so feedback came early, while it was still cheap to act on."
+      ],
+      "quote": "The client should never have to ask how it's going."
+    },
+    "monument": {
+      "body": [
+        "Live at trytidyup.com. Next, it goes white-label."
+      ],
+      "metrics": [
+        {
+          "value": "2",
+          "label": "Languages: German and English"
+        },
+        {
+          "value": "1",
+          "label": "Coordinator checking every booking"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bestway-relocation",
+    "numeral": "V",
+    "title": "Bestway Relocation",
+    "dek": "A quoting and operations platform for a UK removals company, where a quote priced months ago still explains itself.",
+    "principal": "Bestway Relocation",
+    "field": "Removals · Operations · UK",
+    "period": "2026 — Present",
+    "role": "Delivery lead and DevOps, Zylo Technologies",
+    "instruments": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "GoHighLevel",
+      "Docker"
+    ],
+    "doctrine": [
+      "I",
+      "IV"
+    ],
+    "featured": true,
+    "problem": "A removals quote that can't be reproduced later turns into an argument with the customer.",
+    "outcome": "A platform built in numbered steps, each one finished and containerised before the next begins.",
+    "highlight": {
+      "value": "Step by step",
+      "label": "Auth, approvals, audit log, pricing engine"
+    },
+    "cover": "/scans/bestway-relocation.webp",
+    "thesis": [
+      "A removals quote depends on volume, boxes, vehicles, movers and the distance to the depot. Change any rate later and an old quote stops making sense."
+    ],
+    "catalyst": [
+      "Bestway is being built in numbered steps, each written down with its requirements before work starts. Step 0 is done: sign-in, roles, an approval flow for new staff, password reset, rate limiting, an audit log and the outbound email queue, all containerised."
+    ],
+    "friction": {
+      "body": [
+        "The rule that shapes everything: a quote has to be reproducible months later. Rate cards are versioned and never rewritten, distances are stored rather than recalculated, and customer details never leave the platform."
+      ],
+      "quote": "A quote has to make sense on the day someone questions it."
+    },
+    "monument": {
+      "body": [
+        "Step 0 is live in containers; the pricing engine follows in order, against requirements written down first."
+      ],
+      "metrics": [
+        {
+          "value": "0",
+          "label": "Step finished before step 1 starts"
+        },
+        {
+          "value": "1",
+          "label": "Rate card version per quote"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "zarm",
+    "numeral": "VI",
+    "title": "ZARM",
+    "dek": "Zylo's own AI readiness platform: a five-day sprint, a scoring matrix, and a consultant agent that runs the method.",
+    "principal": "Zylo Technologies",
+    "principalUrl": "https://wearezylo.com",
+    "field": "Consulting · AI",
+    "period": "2026",
+    "role": "Delivery lead and DevOps, Zylo Technologies",
+    "instruments": [
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Qdrant",
+      "Next.js",
+      "LiveKit",
+      "Docker"
+    ],
+    "doctrine": [
+      "II",
+      "V"
+    ],
+    "featured": true,
+    "problem": "Companies want AI, but most can't say where it would actually pay off.",
+    "outcome": "A platform that runs a five-day readiness sprint and scores the answer, with an AI voice agent that qualifies who should take it.",
+    "highlight": {
+      "value": "5-day sprint, scored",
+      "label": "Platform, scoring matrix, voice agent"
+    },
+    "cover": "/scans/zarm.webp",
+    "thesis": [
+      "Most companies asking for AI don't know which process to start with. A sprint answers that in five days, if it's run the same way every time."
+    ],
+    "catalyst": [
+      "ZARM is Zylo's own product: dashboards for admins, facilitators and client organisations, the ZARM scoring matrix, and a consultant agent that remembers the method and past case studies. A separate voice agent, Zara, calls leads from the CRM to see if the sprint fits them."
+    ],
+    "friction": {
+      "body": [
+        "Running our own product means we are the client too. The API, worker, database, cache and vector store each run as their own container, with health checks, so the sprint never stops on a bad deploy."
+      ],
+      "quote": "We hold our own product to the rules we sell."
+    },
+    "monument": {
+      "body": [
+        "ZARM runs Zylo's AI Readiness Sprint, from the first qualifying call to the scored report."
+      ],
+      "metrics": [
+        {
+          "value": "5",
+          "label": "Days per readiness sprint"
+        },
+        {
+          "value": "3",
+          "label": "Dashboards: admin, facilitator, organisation"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "magicfeedpro",
+    "numeral": "VII",
+    "title": "MagicFeedPro",
+    "dek": "AI that rewrites whole product catalogues for Google Shopping, with a person approving every change.",
+    "principal": "MagicFeedPro",
+    "principalUrl": "https://magicfeedpro.com",
+    "field": "E-commerce · AI",
+    "period": "2025 — 2026",
+    "role": "Delivery lead and DevOps, Zylo Technologies",
+    "instruments": [
+      "Python",
+      "FastAPI",
+      "OpenAI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "doctrine": [
+      "IV",
+      "V"
+    ],
+    "featured": true,
+    "problem": "One bad prompt could quietly wreck thousands of product listings overnight.",
+    "outcome": "Feed import, AI rewrites with safety checks, side-by-side review and export, on three paid plans.",
+    "highlight": {
+      "value": "Zero to optimised feed",
+      "label": "Import, rewrite, review, export"
+    },
+    "cover": "/scans/magicfeedpro.webp",
+    "thesis": [
+      "Shops with thousands of products can't rewrite every title by hand, and can't trust a model to do it unchecked."
+    ],
+    "catalyst": [
+      "MagicFeedPro imports a feed, rewrites titles, descriptions and highlights with AI, and exports it back for Google Shopping. It runs on Starter, Pro and Agency plans."
+    ],
+    "friction": {
+      "body": [
+        "The risk was scale: a bad change applied to two thousand products at once. Every rewrite passes safety checks and sits beside the original until a person approves it."
+      ],
+      "quote": "Fast is only useful when you can see what changed."
+    },
+    "monument": {
+      "body": [
+        "Live at magicfeedpro.com."
+      ],
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Paid plans"
+        },
+        {
+          "value": "<5 min",
+          "label": "From import to optimised feed"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "willington",
+    "title": "Willington",
+    "dek": "An AI receptionist for a medical centre: Sarah books appointments, syncs every doctor's calendar and texts the patient.",
+    "principal": "Willington Medical Centre",
+    "field": "Health · AI · Scheduling",
+    "period": "2025",
+    "role": "Delivery lead and DevOps, Zylo Technologies",
+    "instruments": [
+      "Django",
+      "Next.js",
+      "Google Calendar API",
+      "Twilio",
+      "AI agents",
+      "Docker"
+    ],
+    "doctrine": [
+      "II",
+      "V"
+    ],
+    "featured": true,
+    "problem": "A clinic's front desk spends its day on the phone moving appointments around.",
+    "outcome": "An AI appointment assistant, a clinic dashboard and calendars that stay in sync for every doctor.",
+    "highlight": {
+      "value": "Front desk, automated",
+      "label": "AI receptionist, calendars, SMS"
+    },
+    "cover": "/scans/willington.webp",
+    "thesis": [
+      "Most of a clinic's phone calls are the same three requests: book, move, cancel. Every one of them pulls someone away from the patient in front of them."
+    ],
+    "catalyst": [
+      "Willington is an AI appointment assistant called Sarah, with a dashboard for the clinic. Admin manages every calendar, each doctor gets their own Google Calendar automatically, and patients get SMS confirmations through Twilio. Each location can run its own agent."
+    ],
+    "friction": {
+      "body": [
+        "Backend, frontend and the agent were built by different people at once, so the team worked from a written task list and a daily end-of-day report: what got done, what's blocked, and on whom. When the frontend was waiting on backend APIs, it showed up in the report that same day, not at the deadline."
+      ],
+      "quote": "A blocker reported today is a decision. Found next week, it's a delay."
+    },
+    "monument": {
+      "body": [
+        "Willington's clinic dashboard manages doctors, locations and appointments, with Sarah taking the bookings."
+      ],
+      "metrics": [
+        {
+          "value": "1",
+          "label": "AI receptionist per location"
+        },
+        {
+          "value": "2",
+          "label": "Calendars every booking lands in: admin and doctor"
+        }
+      ]
+    },
+    "numeral": "VIII"
+  }
+]

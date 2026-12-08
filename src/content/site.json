@@ -1,0 +1,826 @@
+{
+  "author": {
+    "name": "Muhammad Rafy",
+    "mark": "Muhammad Rafy",
+    "title": "Engineering manager and co-founder, Zylo Technologies",
+    "location": "Lahore, Pakistan",
+    "availability": "Taking on a few new products this quarter",
+    "established": "2020",
+    "portrait": "/portrait-rafy.webp",
+    "portraitRatio": 1,
+    "coordinates": "31.5204° N · 74.3587° E",
+    "timeZone": "Asia/Karachi",
+    "signature": "Rafy"
+  },
+  "seo": {
+    "url": "https://portfolio-muhammad-rafys-projects.vercel.app",
+    "title": "Muhammad Rafy — Engineering Manager & DevOps, Zylo Technologies",
+    "description": "Engineering manager and co-founder of Zylo Technologies in Lahore. Runs product delivery for clients in the US, the UK and Germany, from the first call and the written spec to the team, the servers and the handover.",
+    "jobTitle": "Engineering Manager & Co-Founder",
+    "knowsAbout": [
+      "Engineering management",
+      "Product delivery",
+      "Technical project management",
+      "Specifications",
+      "DevOps",
+      "Docker",
+      "AWS",
+      "Azure",
+      "Nginx",
+      "CI/CD",
+      "FastAPI",
+      "Next.js"
+    ]
+  },
+  "hero": {
+    "nameLines": [
+      "Muhammad",
+      "Rafy"
+    ],
+    "kicker": "Printing your copy",
+    "role": "Engineering manager and co-founder of Zylo Technologies. I run the team, the plan and the servers.",
+    "motto": "The person who knows where every piece of your product stands.",
+    "hint": "Click the portrait. Hold to hit harder.",
+    "plainRole": "Engineering manager & co-founder",
+    "ctaWork": "See the work",
+    "ctaEmail": "Email me"
+  },
+  "marquee": [
+    "Specs",
+    "Roadmaps",
+    "Build orders",
+    "Weekly demos",
+    "Docker",
+    "Nginx",
+    "AWS",
+    "Azure",
+    "FastAPI",
+    "Next.js",
+    "Flutter",
+    "GitHub"
+  ],
+  "lexicon": {
+    "thesis": "Thesis",
+    "volumes": "The Volumes",
+    "chronicle": "Chronicle",
+    "instruments": "Instruments",
+    "dispatches": "Dispatches",
+    "commission": "Commission",
+    "doctrine": "The Canon",
+    "colophon": "Colophon",
+    "readVolume": "Read monograph",
+    "workshop": "The Workshop"
+  },
+  "thesis": {
+    "kicker": "A working thesis · revised 2026",
+    "statement": "The next generation of software will not have buttons. It will have <em>brains and voices.</em> And it will be judged by what <u>survives production,</u> not by what impresses in a demo.",
+    "gloss": "",
+    "positions": [
+      {
+        "label": "Mandate",
+        "value": "Idea to income. One owner who answers for every layer, with the right people on each"
+      },
+      {
+        "label": "Method",
+        "value": "Augmented authorship: AI agents build, the machine verifies, I sign off"
+      },
+      {
+        "label": "Horizon",
+        "value": "Products that listen, speak and act on their own"
+      }
+    ]
+  },
+  "chronicle": [
+    {
+      "period": "2025 — Present",
+      "house": "Zylo Technologies",
+      "office": "Co-Founder · Engineering Manager",
+      "mode": "Full-time · Lahore",
+      "url": "https://wearezylo.com",
+      "record": "Co-founded the studio and runs its delivery: scoping with clients, writing the plan, staffing each product with the right people, and setting up the servers it all runs on. Eight products shipped or in flight for clients in the US, the UK and Germany, plus Zylo's own."
+    },
+    {
+      "period": "2020 — 2025",
+      "house": "Independent practice",
+      "office": "Full-Stack & DevOps Engineer",
+      "mode": "Freelance · Remote",
+      "record": "Built and deployed web products for clients end to end, which is where I learned what a project needs before anyone writes code: a clear scope, one owner, and a server someone actually looks after."
+    },
+    {
+      "period": "Degree",
+      "house": "BS Computer Science",
+      "office": "Machine Learning & Data Science",
+      "mode": "University · Lahore",
+      "record": "Computer science with a focus on machine learning and data science, which helps when half the products we're asked for now have AI in them."
+    }
+  ],
+  "instruments": [
+    {
+      "family": "Intent",
+      "note": "Why it should exist at all",
+      "items": [
+        "Scoping & roadmaps",
+        "Figma to production",
+        "Onboarding & signup flows",
+        "Beta programmes",
+        "Release strategy"
+      ]
+    },
+    {
+      "family": "Interface",
+      "note": "Where people meet the product",
+      "items": [
+        "Flutter",
+        "Dart",
+        "React Native",
+        "React",
+        "Kotlin",
+        "Swift"
+      ]
+    },
+    {
+      "family": "Signal",
+      "note": "Where milliseconds decide trust",
+      "items": [
+        "LiveKit",
+        "WebRTC",
+        "WebSockets",
+        "openWakeWord · ONNX",
+        "AssemblyAI",
+        "ElevenLabs"
+      ]
+    },
+    {
+      "family": "Intelligence",
+      "note": "AI workflows that reason and act",
+      "items": [
+        "AI agents via model APIs",
+        "Voice agents · Vapi",
+        "Voice agents · LiveKit",
+        "Tool calling & function routing",
+        "LangChain · LangGraph",
+        "LLM pipelines",
+        "Tavily live search"
+      ]
+    },
+    {
+      "family": "Infrastructure",
+      "note": "Where it all has to keep running",
+      "items": [
+        "Python · FastAPI",
+        "PostgreSQL · Redis",
+        "Linux · Docker · Nginx",
+        "GitHub Actions",
+        "Backblaze B2",
+        "TestFlight · Play Console"
+      ]
+    }
+  ],
+  "dispatches": [
+    {
+      "date": "October 2026",
+      "title": "Your next customer may never see your website",
+      "summary": "Discovery is moving in three phases: from searching and clicking, to asking an assistant for a shortlist, to agents negotiating with agents. Products built only for human eyes will quietly lose the third phase.",
+      "url": "https://www.linkedin.com/in/haris-zahid-762b49370/recent-activity/all/"
+    },
+    {
+      "date": "2026",
+      "title": "The model was never deaf",
+      "summary": "A field note on wake-word detection: why training on synthetic audio failed, why an open-source ONNX model looked broken, and why the fault lived in the Linux audio daemon all along.",
+      "url": "https://www.linkedin.com/in/haris-zahid-762b49370/recent-activity/all/"
+    }
+  ],
+  "commission": {
+    "channels": [
+      {
+        "label": "Email",
+        "value": "mrafybasra2020@gmail.com",
+        "href": "mailto:mrafybasra2020@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "in/muhammad-rafy",
+        "href": "https://www.linkedin.com/in/muhammad-rafy-08a1b3229"
+      },
+      {
+        "label": "GitHub",
+        "value": "mrafy-7",
+        "href": "https://github.com/mrafy-7"
+      }
+    ],
+    "objectionsLabel": "Before you ask",
+    "objections": [
+      {
+        "doubt": "Who do I actually talk to?",
+        "answer": "Me. From the first call to the handover, one person who knows where every piece stands."
+      },
+      {
+        "doubt": "How will I know it's on track?",
+        "answer": "You'll see it working every week. A build you can try beats a status slide."
+      },
+      {
+        "doubt": "What if the scope changes halfway?",
+        "answer": "It will. We write the change down, put a price and a date on it, and you decide."
+      },
+      {
+        "doubt": "What happens after launch?",
+        "answer": "The servers are set up properly, the docs are yours, and you can run it without calling me."
+      }
+    ],
+    "question": "Got a product idea, or a project that's drifting?",
+    "permission": "Twenty minutes, no slides. “Not yet” is a fine answer too.",
+    "language": {
+      "label": "Languages",
+      "value": "English for work · also Urdu and Punjabi"
+    },
+    "copy": {
+      "idle": "Copy email",
+      "done": "Copied"
+    }
+  },
+  "doctrine": {
+    "name": "The Canon",
+    "subtitle": "Six rules for projects that land",
+    "preface": "These are the rules I run projects by and hold my team to, written down so you can hold us to them too.",
+    "laws": [
+      {
+        "numeral": "I",
+        "name": "Write It Down",
+        "maxim": "If it isn't written down, it wasn't decided.",
+        "practice": "Every product gets a spec before it gets code: what it is, who uses it, every state it can be in, and what is still open. It changes by pull request, so everyone builds from the same page.",
+        "yields": "One source of truth the whole team builds from."
+      },
+      {
+        "numeral": "II",
+        "name": "Build in Order",
+        "maxim": "A team without a build order builds whatever is fun first.",
+        "practice": "The work is split into steps, and each step is finished, tested and deployed before the next begins. Progress is tracked against the plan, not against how busy people feel.",
+        "yields": "A build order and a tracker anyone can read."
+      },
+      {
+        "numeral": "III",
+        "name": "One Owner per Thing",
+        "maxim": "Two owners means no owner.",
+        "practice": "Every screen, service and server has one name next to it. Specialists build the parts; one person answers to the client for the whole.",
+        "yields": "A name next to every part, and one for all of it."
+      },
+      {
+        "numeral": "IV",
+        "name": "Bad News Travels First",
+        "maxim": "A client should hear about a delay from me, early.",
+        "practice": "Risks and open questions sit in the plan where the client can see them. A slip reported on Monday is a decision; a slip found on launch day is a crisis.",
+        "yields": "No surprises at the deadline."
+      },
+      {
+        "numeral": "V",
+        "name": "Show It Every Week",
+        "maxim": "A working build beats a status report.",
+        "practice": "Every week the client gets something they can try. Feedback comes while it's still cheap to act on, and nobody has to ask how it's going.",
+        "yields": "A client who is never left guessing."
+      },
+      {
+        "numeral": "VI",
+        "name": "Leave It Running",
+        "maxim": "The project ends. The product shouldn't need me.",
+        "practice": "Servers set up from scripts, backups that are tested, docs handed over, and a client team that can run it on their own.",
+        "yields": "A product that outlives the engagement."
+      }
+    ]
+  },
+  "marginalia": {
+    "_comment": "Handwritten notes in the author's pen. Edit freely; keep them short, dry and true.",
+    "hero": "the one who answers the phone",
+    "thesis": "the only metric I trust",
+    "volumes": "8 written up. more in flight.",
+    "doctrine": "learned the hard way: one missed handoff",
+    "commission": "straight to me, not a sales team.",
+    "notFound": "even I ship a broken link sometimes.",
+    "objections": "heard all four. fair, every one."
+  },
+  "clock": [
+    {
+      "from": 0,
+      "text": "probably watching a deploy"
+    },
+    {
+      "from": 6,
+      "text": "first coffee, first standup"
+    },
+    {
+      "from": 10,
+      "text": "client calls"
+    },
+    {
+      "from": 14,
+      "text": "reviewing what shipped"
+    },
+    {
+      "from": 19,
+      "text": "planning tomorrow"
+    },
+    {
+      "from": 22,
+      "text": "one more deploy"
+    }
+  ],
+  "sections": {
+    "volumes": "Eight products from Zylo, each with the client, the team, the plan and the result.",
+    "chronicle": "From a single screen, to the whole product, to the servers beneath it.",
+    "instruments": "Five layers, one person accountable.",
+    "dispatches": "Notes from the field."
+  },
+  "glance": [
+    {
+      "value": "4+ yrs",
+      "label": "Building cross-platform apps in production"
+    },
+    {
+      "value": "~30",
+      "label": "Live projects on servers I run"
+    },
+    {
+      "value": "iOS · Android · Web",
+      "label": "Shipped to both app stores"
+    },
+    {
+      "value": "1 owner",
+      "label": "One person answers for it; the team builds it"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Process",
+      "href": "/#workshop"
+    },
+    {
+      "label": "Work",
+      "href": "/#volumes"
+    },
+    {
+      "label": "Team",
+      "href": "/#team"
+    },
+    {
+      "label": "Method",
+      "href": "/#method"
+    },
+    {
+      "label": "Experience",
+      "href": "/#chronicle"
+    },
+    {
+      "label": "Stack",
+      "href": "/#instruments"
+    }
+  ],
+  "navContact": "Contact",
+  "kickers": {
+    "volumes": "Selected work",
+    "doctrine": "How I work",
+    "chronicle": "Experience",
+    "instruments": "Tech stack",
+    "dispatches": "Writing",
+    "commission": "Contact",
+    "workshop": "How a project runs"
+  },
+  "workshop": {
+    "dek": "Every project takes the same road, whoever is building it.",
+    "maxim": "Call. Scope. Staff. Ship. Hand over.",
+    "flow": [
+      {
+        "step": "Spec",
+        "text": "Intent written down before any code: the problem, the edge cases, what done looks like."
+      },
+      {
+        "step": "Agents",
+        "text": "Independent tasks dispatched to coding agents in parallel."
+      },
+      {
+        "step": "Verify",
+        "text": "Tests, builds and exit codes. A claim of success is not success."
+      },
+      {
+        "step": "Review",
+        "text": "Every diff read by me. Architecture and judgement stay human."
+      },
+      {
+        "step": "Ship",
+        "text": "CI, beta tracks, then production, on servers I run."
+      }
+    ],
+    "tools": [
+      {
+        "name": "A written spec",
+        "kind": "Plan",
+        "use": "Markdown in the repo, changed by pull request. The Truck75 one runs to 145 pages."
+      },
+      {
+        "name": "GitHub",
+        "kind": "Delivery",
+        "use": "Code, reviews, issues and the plan, all in one place the client can see."
+      },
+      {
+        "name": "A build order",
+        "kind": "Plan",
+        "use": "Numbered steps, each finished and deployed before the next one starts."
+      },
+      {
+        "name": "Docker and Nginx",
+        "kind": "Servers",
+        "use": "Every product runs in containers behind a proxy, set up the same way every time."
+      },
+      {
+        "name": "AWS and Azure",
+        "kind": "Cloud",
+        "use": "Machines set up from a blank account to a monitored production box."
+      },
+      {
+        "name": "Weekly builds",
+        "kind": "Client",
+        "use": "Something the client can try every week, so feedback comes early."
+      }
+    ]
+  },
+  "plates": {},
+  "pile": {
+    "hint": "Everything above, loose. Grab one and throw it; scrolling shakes the box.",
+    "items": [
+      {
+        "label": "Specs"
+      },
+      {
+        "label": "Roadmaps"
+      },
+      {
+        "label": "Build order",
+        "tone": "ghost"
+      },
+      {
+        "label": "Client calls"
+      },
+      {
+        "label": "Weekly demos",
+        "tone": "ghost"
+      },
+      {
+        "label": "Delivered",
+        "tone": "signal"
+      },
+      {
+        "label": "Hiring",
+        "tone": "ghost"
+      },
+      {
+        "label": "Docker"
+      },
+      {
+        "label": "Nginx"
+      },
+      {
+        "label": "AWS"
+      },
+      {
+        "label": "Azure",
+        "tone": "ghost"
+      },
+      {
+        "label": "Linux"
+      },
+      {
+        "label": "GitHub"
+      },
+      {
+        "label": "CI/CD",
+        "tone": "ghost"
+      },
+      {
+        "label": "FastAPI"
+      },
+      {
+        "label": "Next.js"
+      },
+      {
+        "label": "Flutter",
+        "tone": "ghost"
+      },
+      {
+        "label": "PostgreSQL"
+      },
+      {
+        "label": "Python"
+      },
+      {
+        "label": "AI agents",
+        "tone": "ghost"
+      },
+      {
+        "label": "Handover"
+      }
+    ]
+  },
+  "descent": {
+    "lede": "I run the team, the plan and the servers.",
+    "map": {
+      "head": "Five layers, one accountable owner",
+      "line": "This page goes down through all of them, the way I build: from the screen to the server."
+    },
+    "strata": [
+      {
+        "id": "intent",
+        "gauge": "Intent",
+        "note": "Why it should exist at all",
+        "tools": [
+          "Scoping & roadmaps",
+          "Figma to production",
+          "Onboarding & signup flows",
+          "Beta programmes",
+          "Release strategy"
+        ]
+      },
+      {
+        "id": "volumes",
+        "gauge": "Interface",
+        "name": "Interface",
+        "note": "Where people meet the product",
+        "volumes": [
+          "I",
+          "III",
+          "VI"
+        ],
+        "tools": [
+          "Flutter",
+          "Dart",
+          "React Native",
+          "React",
+          "Kotlin",
+          "Swift"
+        ]
+      },
+      {
+        "id": "signal",
+        "gauge": "Signal",
+        "name": "Signal",
+        "note": "Where milliseconds decide trust",
+        "volumes": [
+          "II",
+          "VII"
+        ],
+        "tools": [
+          "LiveKit",
+          "WebRTC",
+          "WebSockets",
+          "openWakeWord · ONNX",
+          "AssemblyAI",
+          "ElevenLabs"
+        ]
+      },
+      {
+        "id": "workshop",
+        "gauge": "Intelligence",
+        "name": "Intelligence",
+        "note": "AI workflows that reason and act",
+        "volumes": [
+          "V",
+          "VIII"
+        ],
+        "tools": [
+          "AI agents via model APIs",
+          "Voice agents · Vapi",
+          "Voice agents · LiveKit",
+          "Tool calling & function routing",
+          "LangChain · LangGraph",
+          "LLM pipelines",
+          "Tavily live search"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "gauge": "Infrastructure",
+        "name": "Infrastructure",
+        "note": "Where it all has to keep running",
+        "volumes": [
+          "IV"
+        ],
+        "tools": [
+          "Python · FastAPI",
+          "PostgreSQL · Redis",
+          "Linux · Docker · Nginx",
+          "GitHub Actions",
+          "Backblaze B2",
+          "TestFlight · Play Console"
+        ]
+      }
+    ],
+    "method": {
+      "name": "Method",
+      "line": "Success that cannot be repeated is luck. This is the method."
+    },
+    "record": "Five places I have built, 2023 to now",
+    "notes": "Field notes",
+    "parts": "The parts",
+    "core": "Contact"
+  },
+  "zine": {
+    "hero": {
+      "print": "/portrait-rafy.webp",
+      "lead": "I take a client's idea to",
+      "stroke": "a team that ships it",
+      "tail": " on a plan they can read, and servers I set up myself.",
+      "role": "Engineering manager and co-founder of Zylo Technologies, in Lahore. Taking on a few new products this quarter.",
+      "hint": "Psst. Click the photo. Hold it longer if the deadline moved again."
+    },
+    "thesis": {
+      "head": "Most projects don't fail on code",
+      "statement": "They fail on a handoff nobody owned, a scope nobody wrote down, a client who heard about the delay last. My job is everything between the first call and the code: the plan, the people, and a promise we can keep.",
+      "facts": "For the record: co-founder of Zylo Technologies, eight products shipped or in flight for clients in the US, the UK and Germany, a DevOps background so the servers are mine too, and a team I trust to build.",
+      "invite": "go on, highlight something. it stays."
+    },
+    "work": {
+      "head": "Eight products I've run at Zylo",
+      "line": "Each with a client, a team, a deadline and a server. Pick any one."
+    },
+    "workshop": {
+      "dek": "Every project takes the same road, whoever is building it. The client can see where it is at every step.",
+      "steps": "How a project gets from a call to launch",
+      "tools": "What I run projects with",
+      "log": [
+        "KICKOFF CHECKLIST",
+        "",
+        "✓ first call: the problem, not the feature list",
+        "✓ scope written down and signed",
+        "✓ spec in the repo, changed by PR",
+        "✓ build order: step 0 before step 1",
+        "✓ one name next to every part",
+        "✓ servers up, deploys automated",
+        "✓ weekly build the client can try",
+        "□ risks raised before they're late",
+        "□ handover: docs, access, backups",
+        "",
+        "signed: Rafy"
+      ]
+    },
+    "method": {
+      "head": "Six rules for projects that land",
+      "line": "Every one exists because somebody, sometimes me, skipped it once. Flip a card for how it works in practice."
+    },
+    "record": {
+      "head": "Where I've been"
+    },
+    "stack": {
+      "head": "Everything we run projects on. Throw it around.",
+      "hint": "Go on, grab one. Scroll fast and the whole box shakes."
+    },
+    "contact": {
+      "doubts": "What people usually ask me first"
+    },
+    "steps": [
+      {
+        "step": "Call",
+        "text": "The first conversation is about the problem, not the feature list."
+      },
+      {
+        "step": "Scope",
+        "text": "What we'll build, what we won't, and what done looks like, written down and agreed."
+      },
+      {
+        "step": "Staff",
+        "text": "The right people for each part, with one name next to each one."
+      },
+      {
+        "step": "Ship",
+        "text": "Built in order, deployed every week, and shown to the client as it lands."
+      },
+      {
+        "step": "Hand over",
+        "text": "Docs, access and servers that run without us. The client owns all of it."
+      }
+    ],
+    "projects": {
+      "scaleconnect": {
+        "hook": "Brokers only hear from most clients when a loan is due. ScaleConnect changes that.",
+        "story": "Scale is two products: ScaleApp, the mobile app buyers use to plan a property portfolio, and ScaleConnect, a broker platform with AI agents for client reviews, readiness tracking, scheduling and meeting notes. Four services, several people, one client record, and the handoff from assistant to broker planned first.",
+        "credit": {
+          "text": "See scaleapp.com.au",
+          "url": "https://scaleapp.com.au"
+        }
+      },
+      "truck75": {
+        "hook": "Five consoles, a driver app, a voice agent and a backend, built by several people at once. Without a plan, they'd drift in a week.",
+        "story": "Truck75 is a dispatch service for US owner-operators. The whole build runs from one private wiki: 145 pages of product, architecture, business rules, open decisions and build order, changed only by pull request. Then the servers, set up to be rebuilt from scripts.",
+        "credit": {
+          "text": "Live at truck75.com",
+          "url": "https://truck75.com"
+        }
+      },
+      "brewly": {
+        "hook": "Four parts, four people, one launch date.",
+        "story": "Brewly is voice ordering for coffee shops: the ordering app, a drive-thru voice agent, a dashboard for bundles and promotions, and the landing page. Different people built each part, and they shipped as one product because one person tracked where every piece stood.",
+        "credit": {
+          "text": "Screens designed by Usfa Shahid",
+          "url": "https://usfashahid.vercel.app"
+        }
+      },
+      "tidyup": {
+        "hook": "A client in Frankfurt, a team in Lahore, and a product built from zero.",
+        "story": "TidyUp is a home-cleaning service: a bilingual Flutter app with Stripe, a FastAPI backend, a console where a coordinator checks every booking, the landing page and the server. The client saw it working as it was built, not at the end.",
+        "credit": {
+          "text": "Live at trytidyup.com",
+          "url": "https://trytidyup.com/en"
+        }
+      },
+      "bestway-relocation": {
+        "hook": "A removals quote has to make sense months later, on the day someone questions it.",
+        "story": "A quoting and operations platform for a UK removals company, built in numbered steps. Step 0 is finished and containerised: sign-in, roles, approvals, an audit log and the email queue. Each step's requirements are written down before anyone starts it."
+      },
+      "zarm": {
+        "hook": "Every company wants AI. Few can say where it would actually pay off.",
+        "story": "ZARM is Zylo's own product: a five-day AI readiness sprint with dashboards for admins, facilitators and clients, a scoring matrix, a consultant agent, and Zara, a voice agent that calls leads to see if the sprint fits. We hold it to the same rules we sell.",
+        "credit": {
+          "text": "See wearezylo.com",
+          "url": "https://wearezylo.com"
+        }
+      },
+      "magicfeedpro": {
+        "hook": "One bad prompt could quietly wreck thousands of product listings overnight.",
+        "story": "MagicFeedPro rewrites whole catalogues for Google Shopping with AI, on three paid plans. Every rewrite passes safety checks, then sits next to the original until a person says yes.",
+        "credit": {
+          "text": "Live at magicfeedpro.com",
+          "url": "https://magicfeedpro.com"
+        }
+      },
+      "willington": {
+        "hook": "Most calls to a clinic are book, move or cancel. Sarah takes them now.",
+        "story": "An AI receptionist for a medical centre, with a clinic dashboard, a Google Calendar for every doctor and SMS confirmations. The team worked from a written task list and a daily end-of-day report, so a blocker showed up the day it happened.",
+        "credit": {
+          "text": "Dashboard by Nuzair Ibrahim",
+          "url": "https://www.nuzair.com"
+        }
+      }
+    },
+    "whispers": [
+      "still here? the best one's a little further down.",
+      "fun fact: the photo breaks. try it.",
+      "you can highlight anything. it stays.",
+      "this is usually where people email me.",
+      "is your project's scope written down anywhere?"
+    ],
+    "team": {
+      "head": "The team I bring with me",
+      "line": "I run the delivery and I answer to the client for it. These are the people I staff our products with, from the apps and the AI to the screens, and the first conversation.",
+      "members": [
+        {
+          "name": "Harry Z.",
+          "role": "Senior Mobile and Full-Stack Engineer",
+          "url": "https://hariszahid.is-a.dev",
+          "site": "hariszahid.is-a.dev",
+          "photo": "/team/harry-z.webp"
+        },
+        {
+          "name": "Arslan Khalid",
+          "role": "Senior AI Engineer",
+          "photo": "/team/arslan-khalid.webp"
+        },
+        {
+          "name": "Aznair Manzoor",
+          "role": "AI Engineer",
+          "url": "https://github.com/Aznair25",
+          "site": "GitHub",
+          "photo": "/team/aznair-manzoor.webp"
+        },
+        {
+          "name": "Hamza Masoud",
+          "role": "Backend and AI Engineer",
+          "photo": "/team/hamza-masoud.webp"
+        },
+        {
+          "name": "Ali Iftikhar",
+          "role": "Backend Developer, Django and FastAPI",
+          "url": "https://aliiftikhar.com",
+          "site": "aliiftikhar.com",
+          "photo": "/team/ali-iftikhar.webp"
+        },
+        {
+          "name": "Nuzair Ibrahim",
+          "role": "Frontend Developer",
+          "url": "https://www.nuzair.com",
+          "site": "nuzair.com",
+          "photo": "/team/nuzair-ibrahim.webp"
+        },
+        {
+          "name": "Usfa Shahid",
+          "role": "UI/UX Designer",
+          "url": "https://usfashahid.vercel.app",
+          "site": "usfashahid.vercel.app",
+          "photo": "/team/usfa-shahid.webp"
+        },
+        {
+          "name": "Shan Khan",
+          "role": "Sales Development Representative",
+          "url": "https://www.linkedin.com/in/shan-khan-87bb09433",
+          "site": "LinkedIn",
+          "photo": "/team/shan-khan.webp"
+        }
+      ]
+    }
+  }
+}

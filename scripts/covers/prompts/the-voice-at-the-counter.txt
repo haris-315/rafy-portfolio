@@ -1,0 +1,5 @@
+SUBJECT: "Voice ordering at a café counter, kept in sync live."
+Left: a simple outline of a café counter with a coffee cup and a tablet stand; sound waves (bone) come from the left edge toward the tablet as if a customer is speaking.
+Centre: the voice waves turn into a single clean orange live-signal line (the accent) that travels to the right.
+Right: that orange line splits and connects to three things at once: an order ticket, a kitchen screen, and a phone — each with a tiny orange check/pulse to show they update at the same instant.
+The idea at a glance: "you talk, and every screen in the café knows instantly."

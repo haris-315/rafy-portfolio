@@ -1,0 +1,5 @@
+SUBJECT: "A user reaches the right person fast, without repeating themselves."
+Left: a user (simple outline head-and-shoulders icon) with a chat bubble.
+Middle: a faded, tangled maze of grey-bone chat bubbles going nowhere (the usual support experience), drawn thin and low-contrast.
+Over it: one clean orange path that cuts straight through the maze, passing a small assistant bot icon, and arriving at a person with a briefcase (the broker) on the right; the chat bubble keeps the same shape along the path to show context is carried, not repeated.
+The idea at a glance: "one continuous thread from question to the right expert."

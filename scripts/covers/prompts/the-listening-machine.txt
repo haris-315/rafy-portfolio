@@ -1,0 +1,5 @@
+SUBJECT: "The wake-word model was never deaf — the audio pipeline was corrupting the sound."
+Left: a smartphone outline with soft bone sound waves arriving from a noisy room (several overlapping waves).
+Centre: those waves enter a pipe / cable that has a visible break or kink in the middle; at that exact break the waveform turns jagged and distorted — mark the break with the orange accent and a soft orange glow (this is the real fault).
+Right: a small neural-network chip (circuit square with nodes) receiving the signal, drawn calmly in bone, clearly NOT the problem.
+The idea at a glance: "the fault is in the pipe, not in the brain."

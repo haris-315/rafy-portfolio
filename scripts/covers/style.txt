@@ -1,0 +1,9 @@
+STYLE (apply exactly, this must match an existing website):
+- Wide landscape 16:9 image, about 1600x900 px. Keep all important content inside the central 70% (the edges will be cropped on narrow cards).
+- Flat, editorial technical illustration / explanatory diagram. Think: a premium engineering magazine infographic. NOT a photo, NOT 3D render, NOT glossy, NOT cartoonish, NOT stock-art people.
+- Background: solid near-black carbon #0A0A09 with an extremely subtle film grain. A faint thin vertical grid (hairlines every ~48px, very low contrast) is allowed.
+- Linework and shapes: warm bone white #EDE7DA, thin precise strokes (1.5–2px look), mostly outline style with a few solid bone shapes.
+- ONE accent colour only: signal orange #FF5A1F, used sparingly (10–15% of the image) to mark exactly the thing that matters (the failure point, the fix, or the live signal). A soft orange glow is allowed around that single focal point.
+- No other colours. No gradients except the soft orange glow.
+- ABSOLUTELY NO TEXT, letters, numbers, words, logos, labels, UI copy or watermarks anywhere in the image. Use icons, arrows and shapes only.
+- Generous negative space, calm composition, reads in one second.

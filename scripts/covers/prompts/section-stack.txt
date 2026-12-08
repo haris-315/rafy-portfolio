@@ -1,0 +1,9 @@
+SUBJECT: "Five strata, one owner." — a full product stack drawn as a geological cross-section.
+Five horizontal layers stacked from top to bottom, each drawn as a slab of rock / earth strata with a slightly different hatch or dot texture, all in bone outline:
+1 (top) a small compass or lightbulb icon (intent),
+2 a smartphone and browser window (interface),
+3 a sound waveform and a radio signal arc (real-time signal),
+4 a small neural network of connected nodes (intelligence),
+5 (bottom) a server rack and a database cylinder (infrastructure).
+One single continuous vertical line, like a drill core or a plumb line, cuts straight through all five layers from the surface to the bottom: draw that line in signal orange with a soft glow, ending at the top in a small solid orange dot (the one person who owns every layer).
+The idea at a glance: "one thread runs through the whole stack."

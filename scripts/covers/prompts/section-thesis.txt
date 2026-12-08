@@ -1,0 +1,6 @@
+SUBJECT: "Judged by what survives production, not by what impresses in a demo."
+A split composition with a thin vertical hairline in the middle.
+Left half (the demo): a smartphone outline on a small pedestal under a clean spotlight cone, perfectly calm, empty space around it. Pristine, but fragile: the pedestal stands on nothing.
+Right half (production): the same smartphone outline, now standing in the real world: diagonal rain lines, jagged noise waves, a broken signal-strength icon, a crowd of tiny overlapping notification dots, a server rack behind it. Despite all of it the phone shows a steady live waveform / heartbeat on its screen, drawn in signal orange with a soft orange glow: it survives.
+No buttons on either phone screen: the left screen is blank, the right screen shows only the orange sound waveform (software with a voice, not buttons).
+The idea at a glance: "the demo is easy; surviving reality is the work."
