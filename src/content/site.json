@@ -2,10 +2,10 @@
   "author": {
     "name": "Muhammad Rafy",
     "mark": "Muhammad Rafy",
-    "title": "Engineering manager and co-founder, Zylo Technologies",
+    "title": "Project manager and DevOps engineer, Zylo Technologies",
     "location": "Lahore, Pakistan",
     "availability": "Taking on a few new products this quarter",
-    "established": "2020",
+    "established": "2023",
     "portrait": "/portrait-rafy.webp",
     "portraitRatio": 1,
     "coordinates": "31.5204° N · 74.3587° E",
@@ -14,9 +14,9 @@
   },
   "seo": {
     "url": "https://portfolio-muhammad-rafys-projects.vercel.app",
-    "title": "Muhammad Rafy — Engineering Manager & DevOps, Zylo Technologies",
-    "description": "Engineering manager and co-founder of Zylo Technologies in Lahore. Runs product delivery for clients in the US, the UK and Germany, from the first call and the written spec to the team, the servers and the handover.",
-    "jobTitle": "Engineering Manager & Co-Founder",
+    "title": "Muhammad Rafy — Project Manager & DevOps, Zylo Technologies",
+    "description": "Project manager and DevOps engineer at Zylo Technologies in Lahore. Runs product delivery for clients in the US, the UK and Germany, from the first call and the written spec to the team, the servers and the handover.",
+    "jobTitle": "Project Manager & DevOps Engineer",
     "knowsAbout": [
       "Engineering management",
       "Product delivery",
@@ -38,10 +38,10 @@
       "Rafy"
     ],
     "kicker": "Printing your copy",
-    "role": "Engineering manager and co-founder of Zylo Technologies. I run the team, the plan and the servers.",
+    "role": "Project manager and DevOps engineer at Zylo Technologies. I run the team, the plan and the servers.",
     "motto": "The person who knows where every piece of your product stands.",
     "hint": "Click the portrait. Hold to hit harder.",
-    "plainRole": "Engineering manager & co-founder",
+    "plainRole": "Project manager & DevOps engineer",
     "ctaWork": "See the work",
     "ctaEmail": "Email me"
   },
@@ -92,26 +92,41 @@
   },
   "chronicle": [
     {
-      "period": "2025 — Present",
+      "period": "2026 — Present",
       "house": "Zylo Technologies",
-      "office": "Co-Founder · Engineering Manager",
-      "mode": "Full-time · Lahore",
+      "office": "Project Manager",
+      "mode": "Full-time · Hybrid",
       "url": "https://wearezylo.com",
-      "record": "Co-founded the studio and runs its delivery: scoping with clients, writing the plan, staffing each product with the right people, and setting up the servers it all runs on. Eight products shipped or in flight for clients in the US, the UK and Germany, plus Zylo's own."
+      "record": "Leads end-to-end delivery of cloud, DevOps, AI and custom software projects: requirements and planning with the client, staffing and coordinating the team, and seeing each one through deployment and the work after launch."
     },
     {
-      "period": "2020 — 2025",
-      "house": "Independent practice",
-      "office": "Full-Stack & DevOps Engineer",
-      "mode": "Freelance · Remote",
-      "record": "Built and deployed web products for clients end to end, which is where I learned what a project needs before anyone writes code: a clear scope, one owner, and a server someone actually looks after."
+      "period": "2025 — Present",
+      "house": "Zylo Technologies",
+      "office": "DevOps Engineer",
+      "mode": "Full-time · On-site",
+      "url": "https://wearezylo.com",
+      "record": "Runs DevOps across the studio's products, getting code from development into production and keeping it there: servers, containers, proxies, pipelines and the cloud they run on."
+    },
+    {
+      "period": "2025",
+      "house": "Tier75",
+      "office": "Full-Stack Developer",
+      "mode": "Full-time",
+      "record": "Led full-stack development across web and mobile apps, owning each one from requirements and technical planning through to delivery, with Next.js and React Native."
+    },
+    {
+      "period": "2024",
+      "house": "RapidTechPro",
+      "office": "Full-Stack Engineer",
+      "mode": "Full-time · On-site",
+      "record": "Built and shipped full-stack web applications, frontend and backend, from implementation through deployment, with MongoDB among the stack."
     },
     {
       "period": "Degree",
       "house": "BS Computer Science",
       "office": "Machine Learning & Data Science",
       "mode": "University · Lahore",
-      "record": "Computer science with a focus on machine learning and data science, which helps when half the products we're asked for now have AI in them."
+      "record": "Computer science with a focus on machine learning and data science, which helps when half the products clients ask for now have AI in them."
     }
   ],
   "instruments": [
@@ -626,13 +641,13 @@
       "lead": "I take a client's idea to",
       "stroke": "a team that ships it",
       "tail": " on a plan they can read, and servers I set up myself.",
-      "role": "Engineering manager and co-founder of Zylo Technologies, in Lahore. Taking on a few new products this quarter.",
+      "role": "Project manager and DevOps engineer at Zylo Technologies, in Lahore. Taking on a few new products this quarter.",
       "hint": "Psst. Click the photo. Hold it longer if the deadline moved again."
     },
     "thesis": {
       "head": "Most projects don't fail on code",
       "statement": "They fail on a handoff nobody owned, a scope nobody wrote down, a client who heard about the delay last. My job is everything between the first call and the code: the plan, the people, and a promise we can keep.",
-      "facts": "For the record: co-founder of Zylo Technologies, eight products shipped or in flight for clients in the US, the UK and Germany, a DevOps background so the servers are mine too, and a team I trust to build.",
+      "facts": "For the record: project manager at Zylo Technologies, eight products shipped or in flight for clients in the US, the UK and Germany, a DevOps engineer too, so the servers are mine, and a team I trust to build.",
       "invite": "go on, highlight something. it stays."
     },
     "work": {

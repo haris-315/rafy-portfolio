@@ -1,6 +1,6 @@
 # Muhammad Rafy — Portfolio
 
-A case file for an engineering manager: typewriter black on manila, one red rubber stamp per screen, eight Zylo products, The Canon (six rules for projects that land), and a typed kickoff checklist. Cloned from the haris-monograph zine and re-themed.
+A case file for a project manager: typewriter black on manila, one red rubber stamp per screen, eight Zylo products, The Canon (six rules for projects that land), and a typed kickoff checklist. Cloned from the haris-monograph zine and re-themed.
 
 ```bash
 npm run dev     # http://localhost:3000
